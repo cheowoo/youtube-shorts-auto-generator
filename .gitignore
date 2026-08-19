@@ -1,0 +1,10 @@
+.env
+service-account-key.json
+venv/
+output/
+__pycache__/
+*.pyc
+logs/
+.claude/settings.local.json
+assets/backgrounds/*.mp4
+assets/intro/*.mp4
